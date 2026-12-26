@@ -1,0 +1,49 @@
+{
+  "downloads" : {
+    "xmb10" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.0",
+      "versionCode" : 65536
+    },
+    "xmb10nfc" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.0",
+      "versionCode" : 65536
+    },
+    "xmb11" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.0",
+      "versionCode" : 65536
+    },
+    "xmb11nfc" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.0",
+      "versionCode" : 65536
+    }
+  },
+  "ext" : {
+    "enableAstroBoxCreatorFeatures" : true
+  },
+  "item" : {
+    "author" : [
+      {
+        "bindABAccount" : true,
+        "name" : "914173667"
+      }
+    ],
+    "cover" : "media/cover.jpg",
+    "description" : "银灰色等高线沿深色表面起伏，勾勒出夜色中的山脊。纤细的数字与山间留白相映，读时清晰。\n\n时间随系统更新。上方显示日期与星期，下方显示天气与摄氏温度，天气数据以设备同步结果为准。息屏保留时间与简化的山脊线。",
+    "icon" : "media/icon.png",
+    "id" : "979818178980",
+    "name" : "夜岭",
+    "preview" : [
+      "media/1.jpg",
+      "media/2.jpg",
+      "media/3.jpg"
+    ],
+    "restype" : "watchface"
+  },
+  "links" : [
+
+  ]
+}
